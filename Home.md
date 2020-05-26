@@ -1,13 +1,12 @@
-Welkom bij de lesverhaal-wiki.
+Welcome to the lesverhaal-wiki.
 
-Note: this wiki is in Dutch. Also, it's used internally to work out stories, so you don't need to understand it to use lesverhaal.
+The purpose of this wiki is to collaborate on story development. The goals of the stories are:
 
-De bedoeling van deze wiki is om samen te werken aan verhalen. De verhalen waaraan we werken hebben als doel:
+0. They must be usable in a classroom setting. They must not contain material that schools would reasonably not want to provide to their students. Note to Americans: it is not reasonable to prevent students from learning about sexuality.
+1. They must be fun to play.
+2. While playing, the player learns about physics.
 
-0. Dat ze bruikbaar zijn als opdracht om leerlingen te laten spelen, dus dat er geen dingen in zitten waarvan het redelijk is dat scholen die niet willen aanbieden.
-1. Dat ze leuk zijn om te spelen.
-2. Dat de speler wat leert over natuurkunde.
+The stories will be implemented in the form of a visual novel, through the use of lesverhaal.
+There is a page with stories (and other components) that are in development. From there, every component has its own page.
 
-Aangezien het met lesverhaal wordt gemaakt, zal het in de vorm van een visual novel gebeuren.
-Er is een pagina met de verhalen (en andere onderdelen) waaraan gewerkt wordt. Vanuit daar heeft elk onderdeel een eigen pagina.
-Het overzicht is hier: [Overzicht](Overzicht)
+[Overview of all components](overview)
