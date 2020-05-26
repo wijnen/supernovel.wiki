@@ -1,20 +1,20 @@
-Dit is een overzicht van alle onderdelen waaraan gewerkt wordt.
+This is an overview of all the components that are in development.
 
-# Verhalen
-Dit is ene lijst van verhalen waaraan gewerkt wordt. Links in de wiki beginnen met *story_*.
+# Stories
+This is a list of stories that are in development. Links in the wiki start with *story_*.
 
-  - [Introductie](story_intro) van de hoofdpersonen
+  - [Introduction](story_intro) of the setting and the main characters.
   - ...
 
-# Plaatjes
-Er zijn plaatjes die horen bij een verhaal, maar ook die horen bij alle verhalen. Hier is een overzicht van plaatjes die nodig of gemaakt zijn. In het geval van sprites gaat het om default, side, blij, triest en mogelijk meer. Links in de wiki beginnen met *gfx_*.
+# Graphics
+There are graphics that are specific to one story, but also others that are common to all (or most) stories. This is an overview of graphics that are in development. For sprites, at least default, side, happy and sad are needed. Possibly more. Links in the wiki start with *gfx_*.
 
-  - Sprites voor [Anja](gfx_Anja)
-  - Sprites voor [Wijnen](gfx_Wijnen)
+  - Sprites for [Anja](gfx_Anja)
+  - Sprites for [Wijnen](gfx_Wijnen)
   - ...
 
-# Geluid
-Muziek en geluidseffecten zijn vaak nuttig. Ze kunnen zelf zijn opgenomen, met de computer zijn gemaakt, of can internet zijn gedownloaded. In dat laatste geval moet je wel opletten dat het is toegestaan, en erbij zetten waar het vandaan komt, wie het gemaakt heeft en door welke licentie je permissie hebt (meestal creative commons, geef aan welke versie). Links in de wiki beginnen met *snd_*.
+# Sound
+Music and sound effects are often useful. They can be recorden, created with the computer, or downloaded from the internet. In the latter case you need to make sure you have a license for using them and save the information about where you found it, who made it and what license it is covered by. The license is usually a creative commons variant. You will need to specify which variant. Links in the wiki start with *snd_*.
 
-  - Muziek voor de [intro](snd_Intro) van een verhaal.
+  - Music for the [intro](snd_Intro) of a story.
   - ...
