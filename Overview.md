@@ -1,4 +1,5 @@
 This is an overview of all the components that are in development.
+All the stories take place in the same world and have roughly the same plot. These common elements are described in the [world information](world) page.
 
 # Stories
 This is a list of stories that are in development. Links in the wiki start with *story_*.
