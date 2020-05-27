@@ -12,6 +12,10 @@ All stories take place in the same world and have roughly the same plot. The det
 
 Dr Wijnen wants to collect special things from locations around the world. He says where they should go and they find some problems which they must solve. In many cases, they need to save Klaas, among other things. In the end they find out what is special about the place and get the object that captures the essence of it. Then they return home.
 
+# Physics
+
+Every story contains puzzles which have a physics concept as a theme. This concept is part of the title, so that players can choose to replay a certain story if they want to practice with that concept.
+
 # Evolution
 
 The characters will evolve during the stories, to keep it interesting:
